@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orthopedic Memory Foam Bed | Paws & Petals Boutique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #8B9A7D;
+            --color-primary-dark: #6B7A5D;
+            --color-background: #F5F0E8;
+            --color-background-alt: #EDE8DF;
+            --color-accent: #C67B5C;
+            --color-accent-dark: #A65D40;
+            --color-text-primary: #2D2A26;
+            --color-text-secondary: #6B6560;
+            --color-white: #FFFFFF;
+            --shadow-soft: 0 4px 20px rgba(45, 42, 38, 0.08);
+            --shadow-hover: 0 8px 30px rgba(45, 42, 38, 0.12);
+            --radius-card: 12px;
+            --radius-button: 8px;
+            --transition: all 0.3s ease;
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'DM Sans', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-background);
+            color: var(--color-text-primary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 500;
+            line-height: 1.2;
+            color: var(--color-text-primary);
+        }
+
+        h1 { font-size: 36px; }
+        h2 { font-size: 28px; }
+        h3 { font-size: 20px; }
+
+        p { color: var(--color-text-secondary); }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            font-family: var(--font-body);
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: var(--radius-button);
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border-color: var(--color-primary);
+            color: var(--color-primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        /* Navigation */
+        .nav-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--color-background);
+            z-index: 1000;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .nav-logo {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-logo svg {
+            width: 32px;
+            height: 32px;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--color-text-secondary);
+            position: relative;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-accent);
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover {
+            color: var(--color-text-primary);
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .nav-icons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-icon {
+            cursor: pointer;
+            color: var(--color-text-secondary);
+            transition: var(--transition);
+        }
+
+        .nav-icon:hover {
+            color: var(--color-accent);
+        }
+
+        .nav-icon svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            font-size: 10px;
+            font-weight: 700;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-icon-wrapper {
+            position: relative;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .mobile-menu-btn span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--color-text-primary);
+            margin: 5px 0;
+            transition: var(--transition);
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 40px;
+            font-size: 14px;
+            color: var(--color-text-secondary);
+        }
+
+        .breadcrumb a {
+            color: var(--color-text-secondary);
+        }
+
+        .breadcrumb a:hover {
+            color: var(--color-accent);
+        }
+
+        .breadcrumb span {
+            color: var(--color-text-primary);
+        }
+
+        .breadcrumb svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* PDP Main */
+        .pdp-hero {
+            padding: 120px 0 60px;
+        }
+
+        .pdp-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .pdp-gallery {
+            position: sticky;
+            top: 100px;
+        }
+
+        .pdp-main-image {
+            width: 100%;
+            height: 500px;
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            background-color: var(--color-white);
+            margin-bottom: 16px;
+        }
+
+        .pdp-main-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .pdp-main-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .pdp-thumbnails {
+            display: flex;
+            gap: 12px;
+        }
+
+        .pdp-thumbnail {
+            width: 80px;
+            height: 80px;
+            border-radius: var(--radius-button);
+            overflow: hidden;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: var(--transition);
+            background: none;
+            padding: 0;
+        }
+
+        .pdp-thumbnail.active,
+        .pdp-thumbnail:hover {
+            border-color: var(--color-primary);
+        }
+
+        .pdp-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .pdp-info {
+            padding-top: 20px;
+        }
+
+        .pdp-category {
+            font-size: 12px;
+            color: var(--color-accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .pdp-info h1 {
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .pdp-rating {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .pdp-rating-stars {
+            display: flex;
+            gap: 2px;
+        }
+
+        .pdp-rating-stars svg {
+            width: 18px;
+            height: 18px;
+            fill: var(--color-accent);
+        }
+
+        .pdp-rating-count {
+            font-size: 14px;
+            color: var(--color-text-secondary);
+        }
+
+        .pdp-price {
+            display: flex;
+            align-items: baseline;
+            gap: 16px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+
+        .pdp-price-current {
+            font-size: 32px;
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+
+        .pdp-price-original {
+            font-size: 20px;
+            color: var(--color-text-secondary);
+            text-decoration: line-through;
+        }
+
+        .pdp-price-save {
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .pdp-description {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 32px;
+            color: var(--color-text-secondary);
+        }
+
+        .pdp-options {
+            margin-bottom: 32px;
+        }
+
+        .pdp-option {
+            margin-bottom: 24px;
+        }
+
+        .pdp-option-label {
+            font-weight: 600;
+            margin-bottom: 12px;
+            display: block;
+            font-size: 14px;
+        }
+
+        .pdp-size-options {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pdp-size-btn {
+            padding: 12px 24px;
+            border: 2px solid var(--color-background-alt);
+            background-color: var(--color-white);
+            border-radius: var(--radius-button);
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--font-body);
+            font-size: 14px;
+        }
+
+        .pdp-size-btn:hover,
+        .pdp-size-btn.active {
+            border-color: var(--color-primary);
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        .pdp-quantity {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            border: 2px solid var(--color-background-alt);
+            border-radius: var(--radius-button);
+            overflow: hidden;
+        }
+
+        .quantity-btn {
+            width: 44px;
+            height: 44px;
+            border: none;
+            background-color: var(--color-white);
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 18px;
+            color: var(--color-text-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quantity-btn:hover {
+            background-color: var(--color-background-alt);
+        }
+
+        .quantity-value {
+            width: 60px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .pdp-actions {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .pdp-actions .btn {
+            flex: 1;
+            padding: 18px 32px;
+        }
+
+        .pdp-wishlist {
+            width: 56px;
+            height: 56px;
+            border: 2px solid var(--color-background-alt);
+            background-color: var(--color-white);
+            border-radius: var(--radius-button);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+
+        .pdp-wishlist:hover {
+            border-color: var(--color-accent);
+            color: var(--color-accent);
+        }
+
+        .pdp-wishlist svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .pdp-features {
+            border-top: 1px solid var(--color-background-alt);
+            padding-top: 24px;
+            margin-bottom: 32px;
+        }
+
+        .pdp-feature-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 14px;
+            color: var(--color-text-secondary);
+        }
+
+        .pdp-feature-item svg {
+            width: 20px;
+            height: 20px;
+            color: var(--color-primary);
+            flex-shrink: 0;
+        }
+
+        /* PDP Accordion */
+        .pdp-accordion {
+            border-top: 1px solid var(--color-background-alt);
+        }
+
+        .accordion-item {
+            border-bottom: 1px solid var(--color-background-alt);
+        }
+
+        .accordion-header {
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 16px;
+            background: none;
+            border: none;
+            width: 100%;
+            text-align: left;
+            font-family: var(--font-body);
+        }
+
+        .accordion-header svg {
+            width: 20px;
+            height: 20px;
+            transition: var(--transition);
+            color: var(--color-text-secondary);
+        }
+
+        .accordion-item.active .accordion-header svg {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .accordion-item.active .accordion-content {
+            max-height: 300px;
+        }
+
+        .accordion-content p {
+            padding-bottom: 20px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* Related Products */
+        .related-products {
+            padding: 80px 0;
+            background-color: var(--color-white);
+        }
+
+        .related-products .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .product-card {
+            background-color: var(--color-white);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 1px solid var(--color-background-alt);
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .product-image {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+            background-color: var(--color-background-alt);
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.08);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .product-info {
+            padding: 16px;
+        }
+
+        .product-category {
+            font-size: 11px;
+            color: var(--color-accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .product-title {
+            font-family: var(--font-heading);
+            font-size: 16px;
+            margin-bottom: 8px;
+            color: var(--color-text-primary);
+        }
+
+        .product-price {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .price-current {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+
+        .price-original {
+            font-size: 13px;
+            color: var(--color-text-secondary);
+            text-decoration: line-through;
+        }
+
+        /* Trust Section */
+        .trust-mini {
+            padding: 24px 0;
+            background-color: var(--color-background-alt);
+            margin-top: 60px;
+        }
+
+        .trust-mini-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            text-align: center;
+        }
+
+        .trust-mini-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .trust-mini-item svg {
+            width: 28px;
+            height: 28px;
+            color: var(--color-accent);
+        }
+
+        .trust-mini-item span {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--color-text-primary);
+        }
+
+        /* Footer */
+        .footer {
+            padding: 60px 0 30px;
+            background-color: var(--color-text-primary);
+            color: var(--color-white);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand h3 {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            color: var(--color-white);
+            margin-bottom: 12px;
+        }
+
+        .footer-brand p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+        }
+
+        .footer-column h4 {
+            font-family: var(--font-body);
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--color-white);
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+        }
+
+        .footer-column a:hover {
+            color: var(--color-accent);
+        }
+
+        .footer-bottom {
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+        }
+
+        .footer-copyright {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 13px;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--color-text-primary);
+            color: var(--color-white);
+            padding: 16px 24px;
+            border-radius: var(--radius-button);
+            box-shadow: var(--shadow-hover);
+            transform: translateY(100px);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: 9999;
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .toast-success {
+            border-left: 4px solid var(--color-primary);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .pdp-main {
+                grid-template-columns: 1fr;
+            }
+
+            .pdp-gallery {
+                position: static;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 28px; }
+            h2 { font-size: 24px; }
+
+            .nav-menu {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .pdp-main-image {
+                height: 350px;
+            }
+
+            .pdp-actions {
+                flex-direction: column;
+            }
+
+            .pdp-wishlist {
+                width: 100%;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-mini-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-header">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2z" fill="#8B9A7D"/>
+                    <path d="M16 8c-1.5 0-2.5 1-2.5 2.5s1 2.5 2.5 2.5 2.5-1 2.5-2.5-1-2.5-2.5-2.5z" fill="#C67B5C"/>
+                    <path d="M22 12c-1-2-3-3-5-3s-4 1-5 3c-1 2.5 0 5 2 7 1 1 2 2 3 2s2-1 3-2c2-2 3-4.5 2-7z" fill="#C67B5C"/>
+                </svg>
+                Paws & Petals
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#journal">Journal</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="nav-icon-wrapper">
+                    <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </div>
+                <div class="nav-icon-wrapper">
+                    <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                    </svg>
+                </div>
+                <div class="nav-icon-wrapper">
+                    <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                    </svg>
+                    <span class="cart-count">3</span>
+                </div>
+                <button class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Page -->
+    <main>
+        <section class="pdp-hero">
+            <div class="container">
+                <!-- Breadcrumb -->
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                    <a href="#">Shop</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                    <a href="#">Beds</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                    <span>Orthopedic Memory Foam Bed</span>
+                </div>
+
+                <div class="pdp-main">
+                    <!-- Gallery -->
+                    <div class="pdp-gallery">
+                        <div class="pdp-main-image">
+                            <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&h=800&fit=crop" alt="Orthopedic Memory Foam Bed" id="mainImage">
+                        </div>
+                        <div class="pdp-thumbnails">
+                            <button class="pdp-thumbnail active" onclick="changeImage(this, 'https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&h=800&fit=crop')">
+                                <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=200&h=200&fit=crop" alt="Bed view 1">
+                            </button>
+                            <button class="pdp-thumbnail" onclick="changeImage(this, 'https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=800&h=800&fit=crop')">
+                                <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=200&h=200&fit=crop" alt="Bed view 2">
+                            </button>
+                            <button class="pdp-thumbnail" onclick="changeImage(this, 'https://images.unsplash.com/photo-1591946614720-90a587da4a36?w=800&h=800&fit=crop')">
+                                <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?w=200&h=200&fit=crop" alt="Bed view 3">
+                            </button>
+                            <button class="pdp-thumbnail" onclick="changeImage(this, 'https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=800&h=800&fit=crop')">
+                                <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=200&h=200&fit=crop" alt="Bed view 4">
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="pdp-info">
+                        <div class="pdp-category">Beds & Bedding</div>
+                        <h1>Orthopedic Memory Foam Bed</h1>
+
+                        <div class="pdp-rating">
+                            <div class="pdp-rating-stars">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            </div>
+                            <span class="pdp-rating-count">4.9 (128 reviews)</span>
+                        </div>
+
+                        <div class="pdp-price">
+                            <span class="pdp-price-current">$129.00</span>
+                            <span class="pdp-price-original">$159.00</span>
+                            <span class="pdp-price-save">Save 19%</span>
+                        </div>
+
+                        <p class="pdp-description">
+                            Give your beloved pet the comfort they deserve with our premium Orthopedic Memory Foam Bed. Crafted with high-density memory foam that conforms to your pet's body, providing optimal support for joints and muscles. The waterproof liner and removable, machine-washable cover make it perfect for everyday use. Designed with your pet's wellness in mind and styled to complement your home aesthetic.
+                        </p>
+
+                        <!-- Size Options -->
+                        <div class="pdp-options">
+                            <div class="pdp-option">
+                                <span class="pdp-option-label">Select Size</span>
+                                <div class="pdp-size-options">
+                                    <button class="pdp-size-btn" data-size="S">Small</button>
+                                    <button class="pdp-size-btn active" data-size="M">Medium</button>
+                                    <button class="pdp-size-btn" data-size="L">Large</button>
+                                    <button class="pdp-size-btn" data-size="XL">Extra Large</button>
+                                </div>
+                            </div>
+
+                            <!-- Quantity -->
+                            <div class="pdp-option">
+                                <span class="pdp-option-label">Quantity</span>
+                                <div class="pdp-quantity">
+                                    <div class="quantity-selector">
+                                        <button class="quantity-btn" onclick="updateQuantity(-1)">−</button>
+                                        <span class="quantity-value" id="quantity">1</span>
+                                        <button class="quantity-btn" onclick="updateQuantity(1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="pdp-actions">
+                            <button class="btn btn-primary" onclick="addToCart()">Add to Cart</button>
+                            <button class="pdp-wishlist" onclick="addToWishlist()">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <!-- Features -->
+                        <div class="pdp-features">
+                            <div class="pdp-feature-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span>Free shipping on orders over $50</span>
+                            </div>
+                            <div class="pdp-feature-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                                </svg>
+                                <span>30-day hassle-free returns</span>
+                            </div>
+                            <div class="pdp-feature-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                </svg>
+                                <span>2-year warranty included</span>
+                            </div>
+                        </div>
+
+                        <!-- Accordion -->
+                        <div class="pdp-accordion">
+                            <div class="accordion-item">
+                                <button class="accordion-header">
+                                    Product Details
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Our Orthopedic Memory Foam Bed features premium high-density memory foam that contours to your pet's body for ultimate comfort. The CertiPUR-US certified foam provides excellent support for pets with joint issues or those who simply deserve the best. The included waterproof liner protects the foam from accidents, and the soft, plush cover is gentle on your pet's fur.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">
+                                    Materials & Care
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Cover: 100% polyester with faux fur lining<br>Foam: CertiPUR-US certified memory foam<br>Liner: Waterproof polyester<br>Care: Remove cover and machine wash cold, tumble dry low. Spot clean foam with mild detergent.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">
+                                    Shipping & Returns
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Free standard shipping on orders over $50. Express shipping available at checkout. Orders typically ship within 1-2 business days. We offer a 30-day return policy - if you're not completely satisfied, simply contact us for a full refund.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trust Mini -->
+                <div class="trust-mini">
+                    <div class="trust-mini-grid">
+                        <div class="trust-mini-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                            <span>2-Year Warranty</span>
+                        </div>
+                        <div class="trust-mini-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/>
+                            </svg>
+                            <span>Free Shipping $50+</span>
+                        </div>
+                        <div class="trust-mini-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                            </svg>
+                            <span>30-Day Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Products -->
+        <section class="related-products">
+            <div class="container">
+                <div class="section-header">
+                    <h2>You May Also Like</h2>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-badge">New</span>
+                            <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=400&h=400&fit=crop" alt="Cozy Cave Bed">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Beds</div>
+                            <h3 class="product-title">Cozy Cave Bed</h3>
+                            <div class="product-price">
+                                <span class="price-current">$89.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?w=400&h=400&fit=crop" alt="Ceramic Food Bowl">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Accessories</div>
+                            <h3 class="product-title">Ceramic Food Bowl</h3>
+                            <div class="product-price">
+                                <span class="price-current">$34.00</span>
+                                <span class="price-original">$42.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400&h=400&fit=crop" alt="Plush Toy Set">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Toys</div>
+                            <h3 class="product-title">Plush Toy Set</h3>
+                            <div class="product-price">
+                                <span class="price-current">$24.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-badge">Best Seller</span>
+                            <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?w=400&h=400&fit=crop" alt="Organic Salmon Food">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Food</div>
+                            <h3 class="product-title">Organic Salmon Recipe</h3>
+                            <div class="product-price">
+                                <span class="price-current">$48.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Paws & Petals</h3>
+                    <p>Where Wellness Meets Style. We believe your pets deserve the best in organic nutrition and designer accessories, all while maintaining our commitment to sustainability.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Pet Food</a></li>
+                        <li><a href="#">Beds & Bedding</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    &copy; 2024 Paws & Petals Boutique. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast -->
+    <div class="toast toast-success" id="toast">
+        Added to cart successfully!
+    </div>
+
+    <script>
+        // Image Gallery
+        function changeImage(button, src) {
+            document.getElementById('mainImage').src = src;
+            document.querySelectorAll('.pdp-thumbnail').forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+            button.classList.add('active');
+        }
+
+        // Quantity
+        function updateQuantity(change) {
+            const quantityEl = document.getElementById('quantity');
+            let quantity = parseInt(quantityEl.textContent) + change;
+            if (quantity < 1) quantity = 1;
+            if (quantity > 10) quantity = 10;
+            quantityEl.textContent = quantity;
+        }
+
+        // Size Selector
+        document.querySelectorAll('.pdp-size-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.pdp-size-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+
+        // Add to Cart
+        function addToCart() {
+            const toast = document.getElementById('toast');
+            toast.textContent = 'Added to cart successfully!';
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Add to Wishlist
+        function addToWishlist() {
+            const toast = document.getElementById('toast');
+            toast.textContent = 'Added to wishlist!';
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Accordion
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const item = header.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+
+        // Mobile menu
+        document.querySelector('.mobile-menu-btn').addEventListener('click', () => {
+            const navMenu = document.querySelector('.nav-menu');
+            navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+        });
+    </script>
+</body>
+</html>
